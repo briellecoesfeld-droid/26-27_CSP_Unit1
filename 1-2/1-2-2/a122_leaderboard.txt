@@ -1,5 +1,5 @@
-Emmett,25
-Mustafa,24
-JamesD,23
-Brielle,22
+Emmett,5
+Mustafa,4
+JamesD,3
+Brielle,2
 Kiedes,0
