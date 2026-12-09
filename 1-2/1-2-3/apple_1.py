@@ -13,16 +13,31 @@ ground_height = -100
 
 apple = trtl.Turtle()
 
+drawer = trtl.Turtle()
+drawer.goto(0,100)
+
+
 #-----functions-----
 # given a turtle, set that turtle to be shaped by the image file
 def draw_apple(active_apple):
   active_apple.shape(apple_image)
+  draw_letter("A")
   wn.update()
 
-def drop_apple(active_apple):
-  active_apple.goto(active_apple.xcor(), ground_height)
+def drop_apple():
+  apple.goto(apple.xcor(), ground_height)
+
+def draw_letter(current_letter):
+  drawer.color("white")
+  drawer.write("A", font=("Arial", 20, "bold"))
 
 #-----function calls-----
 draw_apple(apple)
+
+# Method for keybinding a
+wn.onkeypress(drop_apple, "a")
+
+# Watches for event to respond to
+wn.listen()
 
 wn.mainloop()
